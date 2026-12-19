@@ -1,0 +1,9 @@
+// Deixa o Gradle baixar sozinho o Java 21 que alguns plugins exigem (jvmToolchain 21),
+// caso ele não esteja instalado no PC.
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+include ':app'
+
+apply from: 'capacitor.settings.gradle'

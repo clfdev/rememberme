@@ -1,0 +1,30 @@
+# Dependências e builds
+node_modules/
+dist/
+*.local
+
+# APKs e pacotes gerados (vão para a página de Releases, não para o código)
+*.apk
+*.aab
+apk/
+android/app/release/
+
+# Chave de assinatura e senhas: NUNCA publicar
+keys/
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Configurações locais do PC
+android/local.properties
+.idea/
+android/.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
