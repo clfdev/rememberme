@@ -1,5 +1,7 @@
 # RememberMe
 
+> Resolvendo uma dor aqui de casa com o seguinte aplicativo: **Me lembre (Remember me)**. Em viagens, vc faz a mala ou mochila e fica na casa de um parente ou amigo ou Airbnb. Nessa situação, não é raro esquecer alguma coisa. Então, vc marca a sua viagem (data de ida e data de retorno) e dia e hora para ser lembrado do checkout. Depois, vc cria a lista de pertences podendo digitar ou falar. O aplicativo registra um a um na sua lista. Vc pode usar essa lista tanto para seu checkin (na ida) quanto para o checkout (na volta). O aplicativo vai lhe perguntar item por item se vc lembrou de guardar na mochila. E se a lista não fechar, ficará com a pendência. Vc só não leva se perdeu ou não usou o aplicativo. Ele roda apenas para Android em versão apk (sem passar pelo Play Store). Vc instala diretamente no seu celular a partir do link: https://github.com/clfdev/rememberme/blob/main/README.md. Ele foi passado por um hub de 64 antivírus e nada foi detectado.
+
 **Checklist de viagem por voz para Android.** Você dita o que vai levar, e o celular pergunta item por item se está na mala, na ida e na volta. Assim nada fica para trás.
 
 <p align="center"><img src="assets/icon-only.png" width="120" alt="Ícone do RememberMe"></p>
