@@ -12,6 +12,9 @@ Faça tudo **pelo celular Android**, no navegador Chrome. Requer Android 8.0 ou 
 
 1. No celular, abra esta página (github.com/clfdev/rememberme) e toque em **[⬇️ Baixar a versão mais recente](https://github.com/clfdev/rememberme/releases/latest)**.
 2. Na página da versão, desça até **Assets** e toque em **`app-release.apk`**.
+
+   <img src="docs/baixar-apk.png" width="480" alt="Em Assets, toque em app-release.apk">
+
 3. Se o Chrome avisar que "este tipo de arquivo pode danificar o dispositivo", toque em **Fazer download mesmo assim**.
 4. O Chrome salva o arquivo sozinho na pasta **Download** do celular, sem perguntar onde. (Só pergunta se você ligou "Perguntar onde salvar arquivos" nas configurações de download do Chrome. Nesse caso, escolha **Download**.)
 
