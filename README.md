@@ -4,22 +4,33 @@
 
 <p align="center"><img src="assets/icon-only.png" width="120" alt="Ícone do RememberMe"></p>
 
-## Baixar
+## Baixar e instalar
 
-**[⬇️ Baixar a versão mais recente (APK)](https://github.com/clfdev/rememberme/releases/latest)**
+Faça tudo **pelo celular Android**, no navegador Chrome. Requer Android 8.0 ou mais novo. O app não está na Play Store.
 
-Na página que abrir, toque em `app-release.apk`, na seção **Assets**.
+### 1. Baixar o arquivo
 
-Requer Android 8.0 ou mais novo. Não está na Play Store.
+1. No celular, abra esta página (github.com/clfdev/rememberme) e toque em **[⬇️ Baixar a versão mais recente](https://github.com/clfdev/rememberme/releases/latest)**.
+2. Na página da versão, desça até **Assets** e toque em **`app-release.apk`**.
+3. Se o Chrome avisar que "este tipo de arquivo pode danificar o dispositivo", toque em **Fazer download mesmo assim**.
+4. O Chrome salva o arquivo sozinho na pasta **Download** do celular, sem perguntar onde. (Só pergunta se você ligou "Perguntar onde salvar arquivos" nas configurações de download do Chrome. Nesse caso, escolha **Download**.)
 
-## Como instalar
+### 2. Abrir o arquivo baixado
 
-1. Baixe o arquivo `app-release.apk` no celular.
-2. Abra o arquivo. O Android vai avisar que o app vem de uma "fonte desconhecida": toque em **Configurações** e permita a instalação para o app que abriu o arquivo (Chrome, Arquivos, WhatsApp…).
-3. Volte e toque em **Instalar**.
-4. Se o Google Play Protect perguntar, toque em **Instalar mesmo assim**. Isso aparece para qualquer app instalado fora da Play Store.
+Use o jeito que for mais fácil:
 
-Para atualizar, baixe a versão nova e instale por cima. As suas viagens continuam salvas.
+- Toque em **Abrir** no aviso que aparece embaixo da tela quando o download termina, ou na notificação **Download concluído**.
+- Ou, no Chrome, toque em **⋮ > Downloads** e depois em `app-release.apk`.
+- Ou abra o app de arquivos do celular (**Arquivos**, **Files by Google** ou **Meus arquivos**, na Samsung), entre em **Downloads** e toque em `app-release.apk`.
+
+### 3. Instalar
+
+1. O Android vai avisar que o app vem de uma "fonte desconhecida". Toque em **Configurações** e ative **Permitir desta fonte** para o app que abriu o arquivo (Chrome ou o app de arquivos).
+2. Volte e toque em **Instalar**.
+3. Se o Google Play Protect perguntar, toque em **Mais detalhes > Instalar mesmo assim**. Isso aparece para qualquer app instalado fora da Play Store.
+4. Pronto: o RememberMe aparece na tela de apps. Depois de instalar, você pode apagar o `app-release.apk` da pasta Download.
+
+Para atualizar, baixe a versão nova do mesmo jeito e instale por cima. As suas viagens continuam salvas.
 
 ## O que o app faz
 

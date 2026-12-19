@@ -9,9 +9,9 @@ Primeira versão do RememberMe: checklist de viagem por voz para Android.
 - Funciona sem internet e sem conta: os dados ficam só no celular
 
 ## Como instalar
-1. Baixe o `app-release.apk` abaixo, em **Assets**
-2. Abra o arquivo no celular e permita a instalação de fontes desconhecidas
-3. Toque em **Instalar**
+1. **Pelo celular**, toque em `app-release.apk` abaixo, em **Assets**. Se o Chrome avisar sobre o tipo de arquivo, toque em **Fazer download mesmo assim**. O arquivo vai para a pasta **Download**.
+2. Abra o arquivo pela notificação **Download concluído**, pelo menu **⋮ > Downloads** do Chrome ou pelo app de arquivos (pasta Downloads).
+3. Permita a instalação de fontes desconhecidas para esse app e toque em **Instalar**. Se o Play Protect perguntar, toque em **Instalar mesmo assim**.
 
 Requer Android 8.0 ou mais novo.
 
