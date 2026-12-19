@@ -14,3 +14,7 @@ Primeira versão do RememberMe: checklist de viagem por voz para Android.
 3. Toque em **Instalar**
 
 Requer Android 8.0 ou mais novo.
+
+## Segurança
+- Verificado no VirusTotal: 0 de 64 antivírus encontraram problema ([relatório](https://www.virustotal.com/gui/file/146a56e936a57a63f26b858d223aee3c663dbba130c0a67ad046207d37003707/details))
+- SHA-256 do `app-release.apk`: `146a56e936a57a63f26b858d223aee3c663dbba130c0a67ad046207d37003707`

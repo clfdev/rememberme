@@ -46,6 +46,17 @@ Se você negar o microfone, o app funciona por toque.
 - **Não tem conta, não tem servidor e não coleta dados.** As viagens e as listas ficam só no seu celular. Ao desinstalar o app, elas são apagadas.
 - O reconhecimento de voz é o do próprio Android. Com o português offline instalado, ele pode funcionar sem internet. Com internet, o Android pode usar os serviços de voz do Google, conforme as configurações do seu celular. O RememberMe não guarda nem envia gravações.
 
+## Segurança
+
+O APK da versão 1.0.0 foi analisado no **VirusTotal**: **nenhum dos 64 antivírus** encontrou problema (0/64).
+
+[![Resultado do VirusTotal: 0 de 64](docs/virustotal.png)](https://www.virustotal.com/gui/file/146a56e936a57a63f26b858d223aee3c663dbba130c0a67ad046207d37003707/details)
+
+- **Relatório completo:** [VirusTotal](https://www.virustotal.com/gui/file/146a56e936a57a63f26b858d223aee3c663dbba130c0a67ad046207d37003707/details)
+- **SHA-256 do `app-release.apk`:** `146a56e936a57a63f26b858d223aee3c663dbba130c0a67ad046207d37003707`
+
+Para conferir se o arquivo que você baixou é o mesmo, calcule o SHA-256 dele e compare com o valor acima. No Windows (PowerShell): `Get-FileHash app-release.apk -Algorithm SHA256`. No Linux ou Mac: `sha256sum app-release.apk`.
+
 ## Voz sem internet
 
 Para a voz funcionar no modo avião, instale o português (Brasil) offline:
